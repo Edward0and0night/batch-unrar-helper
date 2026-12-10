@@ -1,6 +1,6 @@
 # 批量解压助手
 
-[![Release](https://img.shields.io/github/v/release/Edward0and0night/batch-unrar-helper?label=download&color=2f6fdd)](../../releases/latest)
+[![Release](https://img.shields.io/github/v/release/Edward0and0night/batch-unrar-helper?label=download&color=2f6fdd)](https://github.com/Edward0and0night/batch-unrar-helper/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-lightgrey.svg)](#已知限制)
 
@@ -15,7 +15,7 @@
 
 ## 直接使用（无需 Python）
 
-到 [**Releases**](../../releases/latest) 页面下载 `批量解压助手.exe`，双击即用。
+到 [**Releases**](https://github.com/Edward0and0night/batch-unrar-helper/releases/latest) 页面下载 `批量解压助手.exe`，双击即用。
 
 - 单文件，约 11.8 MB，**已内嵌 7-Zip 26.06**，本机不需要装 Python，也不需要装 7-Zip
 - 只支持 Windows 10/11 x64
@@ -39,7 +39,7 @@ Get-FileHash .\批量解压助手.exe -Algorithm SHA256
 
 默认是演练模式，只解压不删除。确认结果没问题后，再勾选「解压成功后自动删除原压缩包」。
 
-完整操作说明见 [`使用说明.txt`](使用说明.txt)，快速上手见 [`★ 从这里开始.txt`](★%20从这里开始.txt)。
+完整操作说明见 [`使用说明.txt`](使用说明.txt)，快速上手见 [`★ 从这里开始.txt`](<★ 从这里开始.txt>)。
 
 ## 安全设计
 
