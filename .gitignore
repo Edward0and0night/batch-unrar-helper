@@ -1,0 +1,45 @@
+# 批量解压助手 · 版本管理排除清单
+#
+# 目的：只把「源码 + 打包材料 + 活文档」纳入版本管理，
+# 运行数据与发布产物一律不入库（尤其 config.json 含密码密文）。
+
+# ---- 运行数据（含敏感信息，绝不入库）----
+config.json
+state.json
+hashcache.json
+targets.txt
+state.lock
+crash.log
+*.bak
+*.bak.1
+*.bak.2
+
+# ---- 发布产物 ----
+# exe 走 GitHub Releases 上传，不入库（单个 11 MB，且每次构建哈希都变）。
+# 若确实想让仓库自带成品，把下面两行注释掉。
+/批量解压助手.exe
+/批量解压助手.exe.sha256
+
+# ---- 构建中间产物 ----
+logs/
+build/
+开发/build/
+
+# ---- 验证残留 ----
+test.stdout
+test.stderr
+*.tmp
+*.log
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 编辑器 / 虚拟环境 ----
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
