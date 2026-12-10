@@ -1,5 +1,9 @@
 # 批量解压助手
 
+[![Release](https://img.shields.io/github/v/release/Edward0and0night/batch-unrar-helper?label=download&color=2f6fdd)](../../releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-lightgrey.svg)](#已知限制)
+
 批量处理**统一密码**的 RAR / ZIP / 7z 压缩包（散装单包 + 数字子文件夹里的分卷集），
 自动完成「扫描 → 预检 → 解压 → 指纹校验 → 删除原包 → 清理空壳文件夹」。
 
@@ -11,20 +15,20 @@
 
 ## 直接使用（无需 Python）
 
-下载 `批量解压助手.exe`（在项目根目录），双击即用。
+到 [**Releases**](../../releases/latest) 页面下载 `批量解压助手.exe`，双击即用。
 
-- 单文件，11.8 MB，**已内嵌 7-Zip 26.06**，本机不需要装 Python，也不需要装 7-Zip
+- 单文件，约 11.8 MB，**已内嵌 7-Zip 26.06**，本机不需要装 Python，也不需要装 7-Zip
 - 只支持 Windows 10/11 x64
 - 首次启动约 3 秒（单文件自解压开销），之后更快
 
-校验下载完整性：
+下载页同时提供 `.sha256` 校验文件，可用来确认下载完整：
 
 ```powershell
-# PowerShell
+# PowerShell：与 .sha256 文件里的值比对
 Get-FileHash .\批量解压助手.exe -Algorithm SHA256
 ```
 
-与同目录的 `批量解压助手.exe.sha256` 比对。
+> 本仓库不存放 exe（每次构建哈希都会变），成品统一发布在 Releases。
 
 ## 三步上手
 
